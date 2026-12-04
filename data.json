@@ -1248,6 +1248,23 @@
       "roles": "",
       "sortOrder": 0,
       "customColor": null
+    },
+    {
+      "id": "id-mx9j7wzrudmbh",
+      "name": "Hayden Franson",
+      "initials": "HF",
+      "title": "Director of Corporate Engagement",
+      "department": "Sales & Lead Gen",
+      "teamId": "id-mpegl7yyi99uh",
+      "reportsTo": null,
+      "email": "",
+      "phone": "",
+      "birthday": "",
+      "photoUrl": "",
+      "interests": "",
+      "roles": "",
+      "sortOrder": 0,
+      "customColor": null
     }
   ],
   "departments": [
